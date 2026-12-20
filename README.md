@@ -15,3 +15,4 @@ python hello_ai.py
 ## Git commands practiced
 
 git init, git status, git add, git commit, git log --oneline, git remote add origin, git push, git pull, git clone, git switch -c, git merge
+This line was added on the GitHub website to practice git pull.
